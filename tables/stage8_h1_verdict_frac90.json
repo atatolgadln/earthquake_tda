@@ -1,0 +1,45 @@
+{
+ "raw|rips": {
+  "n_recurrent_features": 33,
+  "labels": {
+   "noise": 29,
+   "mixed": 4
+  },
+  "H1_positive_windows": [],
+  "n_positive": 0,
+  "H1_supported": false
+ },
+ "raw|dtm": {
+  "n_recurrent_features": 47,
+  "labels": {
+   "mixed": 3,
+   "noise": 43,
+   "inside": 1
+  },
+  "H1_positive_windows": [
+   "2023-H1"
+  ],
+  "n_positive": 1,
+  "H1_supported": false
+ },
+ "declustered|rips": {
+  "n_recurrent_features": 19,
+  "labels": {
+   "noise": 16,
+   "mixed": 3
+  },
+  "H1_positive_windows": [],
+  "n_positive": 0,
+  "H1_supported": false
+ },
+ "declustered|dtm": {
+  "n_recurrent_features": 30,
+  "labels": {
+   "noise": 21,
+   "mixed": 9
+  },
+  "H1_positive_windows": [],
+  "n_positive": 0,
+  "H1_supported": false
+ }
+}

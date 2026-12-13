@@ -1,0 +1,26 @@
+{
+ "rows": 14428,
+ "time_first": "2005-01-01 00:36:59",
+ "time_last": "2006-12-31 22:30:21",
+ "unparseable_dates": 0,
+ "lat_range": [
+  35.002,
+  42.639
+ ],
+ "lon_range": [
+  25.028,
+  44.904
+ ],
+ "depth_min": 1.0,
+ "n_depth_lt_1km": 0,
+ "mag_min": 1.7,
+ "duplicate_ids": 0,
+ "missing_values": 0,
+ "types": {
+  "MD": 14428
+ },
+ "warnings": [
+  "no events shallower than 1 km: a minimum-depth filter may have been applied",
+  "minimum magnitude above 1.0"
+ ]
+}

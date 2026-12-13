@@ -1,0 +1,110 @@
+{
+ "file": "data_raw/afad_2023Q3_raw.csv",
+ "sha256": "8376372dda95e8e5faedd3aec4cd70b782d3cdecf0013c7606caac9964402236",
+ "n_rows": 10872,
+ "columns": [
+  "Date",
+  "Longitude",
+  "Latitude",
+  "Depth",
+  "Rms",
+  "Type",
+  "Magnitude",
+  "Location",
+  "EventID"
+ ],
+ "checks": {
+  "unparseable_dates": 0,
+  "missing_values": {
+   "province": 25
+  },
+  "duplicate_event_ids": 0,
+  "duplicate_time_location_magnitude": 0
+ },
+ "coverage": {
+  "time_first": "2023-07-01 00:25:19",
+  "time_last": "2023-09-30 23:12:59",
+  "requested_period": [
+   "2023-01-01 00:00:00",
+   "2023-12-31 23:59:59"
+  ],
+  "lat_range": [
+   35.01544,
+   42.75087
+  ],
+  "lon_range": [
+   25.00405,
+   44.99718
+  ],
+  "requested_box": {
+   "lat": [
+    35.0,
+    43.0
+   ],
+   "lon": [
+    25.0,
+    45.0
+   ]
+  },
+  "n_provinces": 80,
+  "events_per_month": {
+   "2023-07-01": 3775,
+   "2023-08-01": 3793,
+   "2023-09-01": 3304
+  }
+ },
+ "magnitude": {
+  "types": {
+   "ML": 10792,
+   "MW": 80
+  },
+  "by_type": {
+   "ML": {
+    "min": 1.0,
+    "median": 1.6,
+    "max": 4.5
+   },
+   "MW": {
+    "min": 3.0,
+    "median": 3.9,
+    "max": 5.5
+   }
+  },
+  "resolution": 0.1,
+  "n_M>=2.0": 3026,
+  "n_M>=2.5": 1027,
+  "n_M>=3.0": 366,
+  "maxc_mode_bin": 1.5
+ },
+ "domain_class": {
+  "foreign_or_unlabelled": {
+   "n": 119,
+   "n_M>=2.5": 37,
+   "maxc_mode_bin": 1.8
+  },
+  "open_sea": {
+   "n": 933,
+   "n_M>=2.5": 114,
+   "maxc_mode_bin": 1.8
+  },
+  "turkey_inland_water": {
+   "n": 148,
+   "n_M>=2.5": 17,
+   "maxc_mode_bin": 1.9
+  },
+  "turkey_land": {
+   "n": 9672,
+   "n_M>=2.5": 859,
+   "maxc_mode_bin": 1.5
+  }
+ },
+ "depth": {
+  "range_km": [
+   0.0,
+   97.52
+  ],
+  "share_depth_exactly_7.00": 0.375,
+  "share_depth_6.9_to_7.1": 0.596,
+  "share_depth_lt_30": 0.995
+ }
+}

@@ -1,0 +1,16 @@
+bulut,n,hedef_bilesen,eps_km,bilesen_sayisi,dbscan_kume_sayisi,dbscan_esit_bilesen,h0_esit_birlesme,h0_en_buyuk_fark,h1_en_kalici_1,h1_en_kalici_2
+Gürültülü çember,200,50,2.6269,50,50,True,True,1.9938398843066807e-07,41.3,0.9
+Gürültülü çember,200,10,3.6452,10,10,True,True,1.9938398843066807e-07,41.3,0.9
+Gürültülü çember,200,5,3.9948,5,5,True,True,1.9938398843066807e-07,41.3,0.9
+Gürültülü çember,200,2,4.6622,2,2,True,True,1.9938398843066807e-07,41.3,0.9
+Gürültülü çember,200,1,4.7668,1,1,True,True,1.9938398843066807e-07,41.3,0.9
+İki küme,300,50,1.5872,50,50,True,True,2.662093692151757e-07,1.6,1.5
+İki küme,300,10,3.1308,10,10,True,True,2.662093692151757e-07,1.6,1.5
+İki küme,300,5,3.916,5,5,True,True,2.662093692151757e-07,1.6,1.5
+İki küme,300,2,4.6588,2,2,True,True,2.662093692151757e-07,1.6,1.5
+İki küme,300,1,27.0692,1,1,True,True,2.662093692151757e-07,1.6,1.5
+Düzgün noktalar,300,50,5.7046,50,50,True,True,2.3839585772122973e-07,11.7,7.7
+Düzgün noktalar,300,10,7.0742,10,10,True,True,2.3839585772122973e-07,11.7,7.7
+Düzgün noktalar,300,5,7.4638,5,5,True,True,2.3839585772122973e-07,11.7,7.7
+Düzgün noktalar,300,2,9.0287,2,2,True,True,2.3839585772122973e-07,11.7,7.7
+Düzgün noktalar,300,1,9.0762,1,1,True,True,2.3839585772122973e-07,11.7,7.7

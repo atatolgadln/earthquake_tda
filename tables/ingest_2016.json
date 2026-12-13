@@ -1,0 +1,25 @@
+{
+ "rows": 19932,
+ "time_first": "2016-01-01 00:00:23",
+ "time_last": "2016-12-31 23:54:12",
+ "unparseable_dates": 0,
+ "lat_range": [
+  35.008,
+  42.936
+ ],
+ "lon_range": [
+  25.007,
+  44.99
+ ],
+ "depth_min": 0.0,
+ "n_depth_lt_1km": 55,
+ "mag_min": 1.0,
+ "duplicate_ids": 0,
+ "missing_values": 0,
+ "types": {
+  "ML": 19552,
+  "MW": 313,
+  "MD": 67
+ },
+ "warnings": []
+}

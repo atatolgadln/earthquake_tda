@@ -1,0 +1,16 @@
+{
+ "declustered": {
+  "recurrent_rips": 19,
+  "recurrent_dtm": 30,
+  "median_pers_rips": 52.7,
+  "median_pers_dtm": 31.9,
+  "dtm_features_with_rips_counterpart": "6/30"
+ },
+ "raw": {
+  "recurrent_rips": 33,
+  "recurrent_dtm": 47,
+  "median_pers_rips": 38.3,
+  "median_pers_dtm": 19.5,
+  "dtm_features_with_rips_counterpart": "7/47"
+ }
+}

@@ -1,0 +1,26 @@
+{
+ "rips": {
+  "role": "primary",
+  "real_total": 7,
+  "null_total_mean": 3.69,
+  "null_total_q05_q95": [
+   1.0,
+   7.0
+  ],
+  "null_total_max": 9,
+  "p_monte_carlo": 0.08,
+  "supported_at_0.05": false
+ },
+ "dtm": {
+  "role": "secondary",
+  "real_total": 6,
+  "null_total_mean": 12.55,
+  "null_total_q05_q95": [
+   7.0,
+   18.099999999999994
+  ],
+  "null_total_max": 20,
+  "p_monte_carlo": 0.98,
+  "supported_at_0.05": false
+ }
+}

@@ -1,0 +1,4 @@
+window,catalogue,filtration,feature,recurrence,ref_pers,ref_death,ref_cx,ref_cy,eps30,eps40,eps50,final
+2020-H1,declustered,rips,1,0.8,80.273,187.212,-446.71,-61.03,noise,noise,noise,noise
+2020-H2,declustered,rips,0,0.8,122.034,240.303,-272.65,48.56,noise,noise,noise,noise
+2022-H1,declustered,dtm,0,0.8,129.254,406.371,-175.73,-138.41,noise,noise,noise,noise

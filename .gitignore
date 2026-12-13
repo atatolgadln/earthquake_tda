@@ -1,0 +1,34 @@
+# Python & environments
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Generated heavy caches & external datasets
+data_processed/
+proje_kodlari/data_processed/
+data_external/
+proje_kodlari/data_external/
+
+# Avoid duplicating raw AFAD CSVs (already kept under root data_raw/)
+proje_kodlari/data_raw/*.csv
+
+# Archives
+*.zip
+
+# Personal proposal drafts, lecture notes & third-party PDFs
+*.docx
+1919B012635482.pdf
+2209-A Araştırma Önerisi.pdf
+TUBITAK_2209A_Arastirma_Onerisi.pdf
+Kod Rehberi Hangi Adımda Hangi Kod.pdf
+Theory guide*.pdf
+Topolojik Veri Analizi*.pdf
+Quiet regions in Türkiye's seismicity.pdf
+Unusually quiet regions in Türkiye's 2015–2025 seismicity*.pdf
+Screenshot_1.png
+dbscan_eps_scenarios.png
+homology_dimensions_1.png

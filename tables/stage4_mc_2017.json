@@ -1,0 +1,119 @@
+{
+ "2017-H1": {
+  "whole_domain": {
+   "n": 1745,
+   "MAXC": 2.5,
+   "MAXC+0.2": 2.7,
+   "GFT90": 2.5,
+   "GFT95": 2.5,
+   "MAXC_boot_mean": 2.54,
+   "MAXC_boot_sd": 0.05,
+   "GFT90_boot_mean": 2.5,
+   "GFT90_boot_sd": 0.0,
+   "b_at_MAXC+0.2": 0.87,
+   "n_above_MAXC+0.2": 1205
+  },
+  "central (32–38°E)": {
+   "n": 116,
+   "MAXC": 2.6,
+   "MAXC+0.2": 2.8,
+   "GFT90": 2.5,
+   "GFT95": NaN,
+   "b_at_MAXC+0.2": 1.01,
+   "n_above_MAXC+0.2": 67
+  },
+  "east (≥38°E)": {
+   "n": 363,
+   "MAXC": 2.5,
+   "MAXC+0.2": 2.7,
+   "GFT90": 2.5,
+   "GFT95": NaN,
+   "b_at_MAXC+0.2": 0.86,
+   "n_above_MAXC+0.2": 254
+  },
+  "sea (≤50 km)": {
+   "n": 427,
+   "MAXC": 2.7,
+   "MAXC+0.2": 2.9,
+   "GFT90": 2.5,
+   "GFT95": 2.5,
+   "b_at_MAXC+0.2": 0.81,
+   "n_above_MAXC+0.2": 187
+  },
+  "west (<32°E)": {
+   "n": 839,
+   "MAXC": 2.5,
+   "MAXC+0.2": 2.7,
+   "GFT90": 2.5,
+   "GFT95": 2.5,
+   "b_at_MAXC+0.2": 0.85,
+   "n_above_MAXC+0.2": 563
+  }
+ },
+ "2017-H2": {
+  "whole_domain": {
+   "n": 1572,
+   "MAXC": 2.5,
+   "MAXC+0.2": 2.7,
+   "GFT90": 2.5,
+   "GFT95": 2.5,
+   "MAXC_boot_mean": 2.5,
+   "MAXC_boot_sd": 0.0,
+   "GFT90_boot_mean": 2.5,
+   "GFT90_boot_sd": 0.0,
+   "b_at_MAXC+0.2": 0.87,
+   "n_above_MAXC+0.2": 1033
+  },
+  "central (32–38°E)": {
+   "n": 86,
+   "MAXC": 2.5,
+   "MAXC+0.2": 2.7,
+   "GFT90": 2.5,
+   "GFT95": NaN,
+   "b_at_MAXC+0.2": 0.91,
+   "n_above_MAXC+0.2": 58
+  },
+  "east (≥38°E)": {
+   "n": 160,
+   "MAXC": 2.5,
+   "MAXC+0.2": 2.7,
+   "GFT90": 2.5,
+   "GFT95": NaN,
+   "b_at_MAXC+0.2": 0.95,
+   "n_above_MAXC+0.2": 102
+  },
+  "sea (≤50 km)": {
+   "n": 856,
+   "MAXC": 2.5,
+   "MAXC+0.2": 2.7,
+   "GFT90": 2.5,
+   "GFT95": 2.5,
+   "b_at_MAXC+0.2": 0.83,
+   "n_above_MAXC+0.2": 567
+  },
+  "west (<32°E)": {
+   "n": 470,
+   "MAXC": 2.5,
+   "MAXC+0.2": 2.7,
+   "GFT90": 2.5,
+   "GFT95": 2.5,
+   "b_at_MAXC+0.2": 0.91,
+   "n_above_MAXC+0.2": 306
+  }
+ },
+ "whole_year": {
+  "whole_domain": {
+   "n": 3317,
+   "MAXC": 2.5,
+   "MAXC+0.2": 2.7,
+   "GFT90": 2.5,
+   "GFT95": 2.5,
+   "MAXC_boot_mean": 2.5,
+   "MAXC_boot_sd": 0.0,
+   "GFT90_boot_mean": 2.5,
+   "GFT90_boot_sd": 0.0,
+   "b_at_MAXC+0.2": 0.87,
+   "n_above_MAXC+0.2": 2238
+  }
+ }
+}

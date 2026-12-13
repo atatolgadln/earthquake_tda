@@ -1,0 +1,52 @@
+{
+ "buffer_km": 50.0,
+ "projection": "+proj=lcc +lat_0=39 +lon_0=35 +lat_1=37 +lat_2=41 +x_0=0 +y_0=0 +ellps=WGS84 +units=km +no_defs +type=crs",
+ "coastline": "Natural Earth 1:110m (geopandas 0.14 naturalearth_lowres)",
+ "by_class": {
+  "foreign_or_unlabelled": {
+   "n": 731,
+   "n_in_domain": 0,
+   "n_in_domain_M>=2.5": 0
+  },
+  "open_sea": {
+   "n": 17794,
+   "n_in_domain": 15782,
+   "n_in_domain_M>=2.5": 1713
+  },
+  "turkey_inland_water": {
+   "n": 1550,
+   "n_in_domain": 1550,
+   "n_in_domain_M>=2.5": 175
+  },
+  "turkey_land": {
+   "n": 39355,
+   "n_in_domain": 39355,
+   "n_in_domain_M>=2.5": 2795
+  },
+  "unlabelled": {
+   "n": 7,
+   "n_in_domain": 0,
+   "n_in_domain_M>=2.5": 0
+  }
+ },
+ "total_in_domain": 56687,
+ "total_in_domain_M>=2.5": 4683,
+ "total_in_domain_M>=3.0": 1781,
+ "label_vs_polygon_check": {
+  "land_labelled_events_outside_polygon": 3550,
+  "their_median_distance_km": 7.531120461040176,
+  "their_max_distance_km": 29.490301326470913
+ },
+ "window_2017-H2_M>=2.5": 1572,
+ "window_2017-H1_M>=2.5": 1746,
+ "window_2018-H2_M>=2.5": 675,
+ "window_2018-H1_M>=2.5": 690,
+ "projection_distortion_vs_haversine": {
+  "n_pairs": 49969,
+  "median_rel": 0.0017163023793120647,
+  "mean_rel": 0.0015117610623844114,
+  "p99_rel": 0.0023752984344513595,
+  "max_rel": 0.0029964316500740874,
+  "note": "haversine uses a spherical Earth (R = 6371.0088 km); the projection uses the WGS84 ellipsoid, so part of the difference is sphere-vs-ellipsoid, not projection error"
+ }
+}

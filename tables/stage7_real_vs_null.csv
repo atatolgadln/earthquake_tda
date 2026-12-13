@@ -1,0 +1,17 @@
+design,catalogue,filtration,n_windows,recurrent_per_window,recurrent_pers>=50km_per_window,median_max_recurrence
+real N250,declustered,dtm,22,0.05,0.05,0.5
+real N250,declustered,rips,22,0.09,0.09,0.57
+real N250,raw,dtm,22,0.0,0.0,0.32
+real N250,raw,rips,22,0.0,0.0,0.3
+null N250,declustered,dtm,66,0.0,0.0,0.5
+null N250,declustered,rips,66,0.02,0.02,0.5
+null N250,raw,dtm,66,0.0,0.0,0.3
+null N250,raw,rips,66,0.0,0.0,0.25
+real 90%,declustered,dtm,22,1.36,0.41,0.85
+real 90%,declustered,rips,22,0.86,0.5,0.8
+real 90%,raw,dtm,22,2.14,0.41,0.9
+real 90%,raw,rips,22,1.5,0.55,0.88
+null 90%,declustered,dtm,66,1.29,0.59,0.85
+null 90%,declustered,rips,66,0.35,0.26,0.75
+null 90%,raw,dtm,56,0.45,0.02,0.3
+null 90%,raw,rips,66,0.83,0.3,0.8

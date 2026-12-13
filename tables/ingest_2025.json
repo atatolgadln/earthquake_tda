@@ -1,0 +1,26 @@
+{
+ "rows": 50247,
+ "time_first": "2025-01-01 00:57:49",
+ "time_last": "2025-12-31 23:58:05",
+ "unparseable_dates": 0,
+ "lat_range": [
+  35.001,
+  42.999
+ ],
+ "lon_range": [
+  25.014,
+  44.98
+ ],
+ "depth_min": 0.0,
+ "n_depth_lt_1km": 50,
+ "mag_min": 1.0,
+ "duplicate_ids": 0,
+ "missing_values": 13,
+ "types": {
+  "ML": 49741,
+  "MW": 506
+ },
+ "warnings": [
+  "data-quality issue"
+ ]
+}

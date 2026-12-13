@@ -1,0 +1,206 @@
+{
+ "A_uniform": {
+  "V1": {
+   "n_points": 300,
+   "ripser_max_abs_diff": 2.3839585772122973e-07,
+   "gudhi_max_abs_diff": 0.0
+  },
+  "V2": {
+   "generic_eps(quantiles)": {
+    "n": 15,
+    "DBSCAN_mismatch": 0,
+    "DBSCAN_mismatch_after_eps*(1+1e-9)": 0,
+    "GUDHI_Rips_mismatch": 0
+   },
+   "eps_exactly_a_merge_height": {
+    "n": 10,
+    "DBSCAN_mismatch": 4,
+    "DBSCAN_mismatch_after_eps*(1+1e-9)": 0,
+    "GUDHI_Rips_mismatch": 0
+   },
+   "eps_exactly_a_pairwise_distance": {
+    "n": 10,
+    "DBSCAN_mismatch": 1,
+    "DBSCAN_mismatch_after_eps*(1+1e-9)": 0,
+    "GUDHI_Rips_mismatch": 0
+   },
+   "max_abs_diff_sklearn_vs_scipy_distances": 7.467165774599493e-12
+  },
+  "V3_eps": 5.59,
+  "V3": {
+   "min_samples=1": {
+    "ARI_vs_Rips_components": 1.0,
+    "noise_fraction": 0.0
+   },
+   "min_samples=3": {
+    "ARI_vs_Rips_components": 0.9982,
+    "noise_fraction": 0.117
+   },
+   "min_samples=5": {
+    "ARI_vs_Rips_components": 0.5786,
+    "noise_fraction": 0.477
+   },
+   "min_samples=10": {
+    "ARI_vs_Rips_components": 0.0,
+    "noise_fraction": 1.0
+   },
+   "min_samples=20": {
+    "ARI_vs_Rips_components": 0.0,
+    "noise_fraction": 1.0
+   }
+  }
+ },
+ "B_two_clusters": {
+  "V1": {
+   "n_points": 300,
+   "ripser_max_abs_diff": 2.662093692151757e-07,
+   "gudhi_max_abs_diff": 0.0
+  },
+  "V2": {
+   "generic_eps(quantiles)": {
+    "n": 15,
+    "DBSCAN_mismatch": 0,
+    "DBSCAN_mismatch_after_eps*(1+1e-9)": 0,
+    "GUDHI_Rips_mismatch": 0
+   },
+   "eps_exactly_a_merge_height": {
+    "n": 10,
+    "DBSCAN_mismatch": 2,
+    "DBSCAN_mismatch_after_eps*(1+1e-9)": 0,
+    "GUDHI_Rips_mismatch": 0
+   },
+   "eps_exactly_a_pairwise_distance": {
+    "n": 10,
+    "DBSCAN_mismatch": 0,
+    "DBSCAN_mismatch_after_eps*(1+1e-9)": 0,
+    "GUDHI_Rips_mismatch": 0
+   },
+   "max_abs_diff_sklearn_vs_scipy_distances": 6.8174216272254284e-12
+  },
+  "V3_eps": 1.436,
+  "V3": {
+   "min_samples=1": {
+    "ARI_vs_Rips_components": 1.0,
+    "noise_fraction": 0.0
+   },
+   "min_samples=3": {
+    "ARI_vs_Rips_components": 0.9992,
+    "noise_fraction": 0.22
+   },
+   "min_samples=5": {
+    "ARI_vs_Rips_components": 0.5005,
+    "noise_fraction": 0.423
+   },
+   "min_samples=10": {
+    "ARI_vs_Rips_components": 0.044,
+    "noise_fraction": 0.867
+   },
+   "min_samples=20": {
+    "ARI_vs_Rips_components": 0.0,
+    "noise_fraction": 1.0
+   }
+  }
+ },
+ "C_noisy_circle": {
+  "V1": {
+   "n_points": 200,
+   "ripser_max_abs_diff": 1.993839902070249e-07,
+   "gudhi_max_abs_diff": 0.0
+  },
+  "V2": {
+   "generic_eps(quantiles)": {
+    "n": 15,
+    "DBSCAN_mismatch": 0,
+    "DBSCAN_mismatch_after_eps*(1+1e-9)": 0,
+    "GUDHI_Rips_mismatch": 0
+   },
+   "eps_exactly_a_merge_height": {
+    "n": 10,
+    "DBSCAN_mismatch": 3,
+    "DBSCAN_mismatch_after_eps*(1+1e-9)": 0,
+    "GUDHI_Rips_mismatch": 0
+   },
+   "eps_exactly_a_pairwise_distance": {
+    "n": 10,
+    "DBSCAN_mismatch": 1,
+    "DBSCAN_mismatch_after_eps*(1+1e-9)": 0,
+    "GUDHI_Rips_mismatch": 0
+   },
+   "max_abs_diff_sklearn_vs_scipy_distances": 3.1480928974758626e-12
+  },
+  "V3_eps": 2.592,
+  "V3": {
+   "min_samples=1": {
+    "ARI_vs_Rips_components": 1.0,
+    "noise_fraction": 0.0
+   },
+   "min_samples=3": {
+    "ARI_vs_Rips_components": 0.9959,
+    "noise_fraction": 0.175
+   },
+   "min_samples=5": {
+    "ARI_vs_Rips_components": 0.7019,
+    "noise_fraction": 0.435
+   },
+   "min_samples=10": {
+    "ARI_vs_Rips_components": 0.0,
+    "noise_fraction": 1.0
+   },
+   "min_samples=20": {
+    "ARI_vs_Rips_components": 0.0,
+    "noise_fraction": 1.0
+   }
+  }
+ },
+ "D_inhomogeneous_hole": {
+  "V1": {
+   "n_points": 780,
+   "ripser_max_abs_diff": 4.645737323727417e-07,
+   "gudhi_max_abs_diff": 0.0
+  },
+  "V2": {
+   "generic_eps(quantiles)": {
+    "n": 15,
+    "DBSCAN_mismatch": 0,
+    "DBSCAN_mismatch_after_eps*(1+1e-9)": 0,
+    "GUDHI_Rips_mismatch": 0
+   },
+   "eps_exactly_a_merge_height": {
+    "n": 10,
+    "DBSCAN_mismatch": 4,
+    "DBSCAN_mismatch_after_eps*(1+1e-9)": 0,
+    "GUDHI_Rips_mismatch": 0
+   },
+   "eps_exactly_a_pairwise_distance": {
+    "n": 10,
+    "DBSCAN_mismatch": 0,
+    "DBSCAN_mismatch_after_eps*(1+1e-9)": 0,
+    "GUDHI_Rips_mismatch": 0
+   },
+   "max_abs_diff_sklearn_vs_scipy_distances": 1.4220263855335702e-11
+  },
+  "V3_eps": 1.404,
+  "V3": {
+   "min_samples=1": {
+    "ARI_vs_Rips_components": 1.0,
+    "noise_fraction": 0.0
+   },
+   "min_samples=3": {
+    "ARI_vs_Rips_components": 0.9989,
+    "noise_fraction": 0.296
+   },
+   "min_samples=5": {
+    "ARI_vs_Rips_components": 0.9039,
+    "noise_fraction": 0.465
+   },
+   "min_samples=10": {
+    "ARI_vs_Rips_components": 0.6726,
+    "noise_fraction": 0.774
+   },
+   "min_samples=20": {
+    "ARI_vs_Rips_components": 0.2887,
+    "noise_fraction": 0.89
+   }
+  }
+ }
+}

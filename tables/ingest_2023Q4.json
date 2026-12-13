@@ -1,0 +1,24 @@
+{
+ "rows": 9223,
+ "time_first": "2023-10-01 00:05:31",
+ "time_last": "2023-12-31 23:30:15",
+ "unparseable_dates": 0,
+ "lat_range": [
+  35.033,
+  42.816
+ ],
+ "lon_range": [
+  25.165,
+  44.998
+ ],
+ "depth_min": 0.39,
+ "n_depth_lt_1km": 5,
+ "mag_min": 1.0,
+ "duplicate_ids": 0,
+ "missing_values": 0,
+ "types": {
+  "ML": 9152,
+  "MW": 71
+ },
+ "warnings": []
+}

@@ -1,0 +1,142 @@
+{
+ "file": "data_raw/afad_2009-2010_raw.csv",
+ "sha256": "90c46043444fc5f558eef16dc1fe78d27c8cb7f178036cb5cb5bdf101830a8e4",
+ "n_rows": 33886,
+ "columns": [
+  "Date",
+  "Longitude",
+  "Latitude",
+  "Depth",
+  "Rms",
+  "Type",
+  "Magnitude",
+  "Location",
+  "EventID"
+ ],
+ "checks": {
+  "unparseable_dates": 0,
+  "missing_values": {
+   "province": 103
+  },
+  "duplicate_event_ids": 0,
+  "duplicate_time_location_magnitude": 11
+ },
+ "coverage": {
+  "time_first": "2009-01-01 00:50:11",
+  "time_last": "2010-12-31 23:15:39",
+  "requested_period": [
+   "2009-01-01 00:00:00",
+   "2010-12-31 23:59:59"
+  ],
+  "lat_range": [
+   35.0034,
+   42.9817
+  ],
+  "lon_range": [
+   25.0258,
+   44.9958
+  ],
+  "requested_box": {
+   "lat": [
+    35.0,
+    43.0
+   ],
+   "lon": [
+    25.0,
+    45.0
+   ]
+  },
+  "n_provinces": 83,
+  "events_per_month": {
+   "2009-01-01": 983,
+   "2009-02-01": 1359,
+   "2009-03-01": 1602,
+   "2009-04-01": 1216,
+   "2009-05-01": 1502,
+   "2009-06-01": 1432,
+   "2009-07-01": 1151,
+   "2009-08-01": 1257,
+   "2009-09-01": 1249,
+   "2009-10-01": 1134,
+   "2009-11-01": 957,
+   "2009-12-01": 1230,
+   "2010-01-01": 1331,
+   "2010-02-01": 1091,
+   "2010-03-01": 1651,
+   "2010-04-01": 1641,
+   "2010-05-01": 1843,
+   "2010-06-01": 1583,
+   "2010-07-01": 1625,
+   "2010-08-01": 1713,
+   "2010-09-01": 1502,
+   "2010-10-01": 1483,
+   "2010-11-01": 1932,
+   "2010-12-01": 1419
+  }
+ },
+ "magnitude": {
+  "types": {
+   "MD": 32788,
+   "ML": 1097,
+   "MW": 1
+  },
+  "by_type": {
+   "MD": {
+    "min": 1.0,
+    "median": 2.7,
+    "max": 4.7
+   },
+   "ML": {
+    "min": 1.1,
+    "median": 3.3,
+    "max": 6.2
+   },
+   "MW": {
+    "min": 4.8,
+    "median": 4.8,
+    "max": 4.8
+   }
+  },
+  "resolution": 0.1,
+  "n_M>=2.0": 33613,
+  "n_M>=2.5": 28762,
+  "n_M>=3.0": 6116,
+  "maxc_mode_bin": 2.7
+ },
+ "domain_class": {
+  "foreign_or_unlabelled": {
+   "n": 1478,
+   "n_M>=2.5": 1450,
+   "maxc_mode_bin": 2.8
+  },
+  "open_sea": {
+   "n": 4361,
+   "n_M>=2.5": 3912,
+   "maxc_mode_bin": 2.8
+  },
+  "turkey_inland_water": {
+   "n": 981,
+   "n_M>=2.5": 822,
+   "maxc_mode_bin": 2.6
+  },
+  "turkey_land": {
+   "n": 27065,
+   "n_M>=2.5": 22577,
+   "maxc_mode_bin": 2.7
+  },
+  "unlabelled": {
+   "n": 1,
+   "n_M>=2.5": 1,
+   "maxc_mode_bin": 3.4
+  }
+ },
+ "depth": {
+  "range_km": [
+   1.01,
+   137.74
+  ],
+  "share_depth_exactly_7.00": 0.269,
+  "share_depth_6.9_to_7.1": 0.569,
+  "share_depth_lt_30": 0.989
+ }
+}

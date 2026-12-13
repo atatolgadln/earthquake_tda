@@ -1,0 +1,118 @@
+{
+ "file": "data_raw/2016_data.csv",
+ "sha256": "4b264df66eadbf93f8604d53ba15cb3d072fba2578b45e0a01b67369cf7ead40",
+ "n_rows": 1555,
+ "columns": [
+  "Date",
+  "Longitude",
+  "Latitude",
+  "Depth",
+  "Rms",
+  "Type",
+  "Magnitude",
+  "Location",
+  "EventID"
+ ],
+ "checks": {
+  "unparseable_dates": 0,
+  "missing_values": {},
+  "duplicate_event_ids": 0,
+  "duplicate_time_location_magnitude": 0
+ },
+ "coverage": {
+  "time_first": "2016-01-01 00:54:09",
+  "time_last": "2016-12-31 17:39:50",
+  "requested_period": [
+   "2016-01-01 00:00:00",
+   "2016-12-31 23:59:59"
+  ],
+  "lat_range": [
+   33.917,
+   42.2781
+  ],
+  "lon_range": [
+   24.7875,
+   44.4068
+  ],
+  "requested_box": {
+   "lat": [
+    35.0,
+    43.0
+   ],
+   "lon": [
+    25.0,
+    45.0
+   ]
+  },
+  "n_provinces": 71,
+  "events_per_month": {
+   "2016-01-01": 152,
+   "2016-02-01": 125,
+   "2016-03-01": 122,
+   "2016-04-01": 118,
+   "2016-05-01": 120,
+   "2016-06-01": 148,
+   "2016-07-01": 149,
+   "2016-08-01": 111,
+   "2016-09-01": 153,
+   "2016-10-01": 127,
+   "2016-11-01": 108,
+   "2016-12-01": 122
+  }
+ },
+ "magnitude": {
+  "types": {
+   "ML": 1263,
+   "MW": 291,
+   "MD": 1
+  },
+  "by_type": {
+   "MD": {
+    "min": 2.6,
+    "median": 2.6,
+    "max": 2.6
+   },
+   "ML": {
+    "min": 2.5,
+    "median": 2.7,
+    "max": 3.7
+   },
+   "MW": {
+    "min": 2.6,
+    "median": 3.7,
+    "max": 5.2
+   }
+  },
+  "resolution": 0.1,
+  "n_M>=2.0": 1555,
+  "n_M>=2.5": 1555,
+  "n_M>=3.0": 595,
+  "maxc_mode_bin": 2.5
+ },
+ "domain_class": {
+  "open_sea": {
+   "n": 574,
+   "n_M>=2.5": 574,
+   "maxc_mode_bin": 2.5
+  },
+  "turkey_inland_water": {
+   "n": 92,
+   "n_M>=2.5": 92,
+   "maxc_mode_bin": 2.5
+  },
+  "turkey_land": {
+   "n": 889,
+   "n_M>=2.5": 889,
+   "maxc_mode_bin": 2.5
+  }
+ },
+ "depth": {
+  "range_km": [
+   0.15,
+   136.4
+  ],
+  "share_depth_exactly_7.00": 0.05,
+  "share_depth_6.9_to_7.1": 0.228,
+  "share_depth_lt_30": 0.932
+ }
+}

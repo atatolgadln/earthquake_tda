@@ -1,0 +1,46 @@
+{
+ "aftershocks_only": {
+  "2024-H1 M>=2.5": {
+   "raw": 1276,
+   "declustered": 491,
+   "removed_share": 0.615
+  },
+  "2024-H1 M>=3.0": {
+   "raw": 487,
+   "declustered": 213,
+   "removed_share": 0.563
+  },
+  "2024-H2 M>=2.5": {
+   "raw": 990,
+   "declustered": 444,
+   "removed_share": 0.552
+  },
+  "2024-H2 M>=3.0": {
+   "raw": 373,
+   "declustered": 192,
+   "removed_share": 0.485
+  }
+ },
+ "aftershocks_and_foreshocks": {
+  "2024-H1 M>=2.5": {
+   "raw": 1276,
+   "declustered": 339,
+   "removed_share": 0.734
+  },
+  "2024-H1 M>=3.0": {
+   "raw": 487,
+   "declustered": 146,
+   "removed_share": 0.7
+  },
+  "2024-H2 M>=2.5": {
+   "raw": 990,
+   "declustered": 326,
+   "removed_share": 0.671
+  },
+  "2024-H2 M>=3.0": {
+   "raw": 373,
+   "declustered": 144,
+   "removed_share": 0.614
+  }
+ }
+}

@@ -1,0 +1,124 @@
+{
+ "file": "data_raw/afad_2024_full_raw.csv",
+ "sha256": "9be2ee2d4e2c38b52110206149099c7691d7532935c792213421a1546cba5397",
+ "n_rows": 32191,
+ "columns": [
+  "Date",
+  "Longitude",
+  "Latitude",
+  "Depth",
+  "Rms",
+  "Type",
+  "Magnitude",
+  "Location",
+  "EventID"
+ ],
+ "checks": {
+  "unparseable_dates": 0,
+  "missing_values": {
+   "province": 147
+  },
+  "duplicate_event_ids": 0,
+  "duplicate_time_location_magnitude": 0
+ },
+ "coverage": {
+  "time_first": "2024-01-01 00:14:17",
+  "time_last": "2024-12-31 23:58:03",
+  "requested_period": [
+   "2024-01-01 00:00:00",
+   "2024-12-31 23:59:59"
+  ],
+  "lat_range": [
+   35.00594,
+   42.87417
+  ],
+  "lon_range": [
+   25.00232,
+   44.98691
+  ],
+  "requested_box": {
+   "lat": [
+    35.0,
+    43.0
+   ],
+   "lon": [
+    25.0,
+    45.0
+   ]
+  },
+  "n_provinces": 84,
+  "events_per_month": {
+   "2024-01-01": 3400,
+   "2024-02-01": 3246,
+   "2024-03-01": 3036,
+   "2024-04-01": 2691,
+   "2024-05-01": 2754,
+   "2024-06-01": 2364,
+   "2024-07-01": 2135,
+   "2024-08-01": 2534,
+   "2024-09-01": 1985,
+   "2024-10-01": 2579,
+   "2024-11-01": 2754,
+   "2024-12-01": 2713
+  }
+ },
+ "magnitude": {
+  "types": {
+   "ML": 31958,
+   "MW": 233
+  },
+  "by_type": {
+   "ML": {
+    "min": 0.4,
+    "median": 1.5,
+    "max": 4.9
+   },
+   "MW": {
+    "min": 3.0,
+    "median": 4.0,
+    "max": 5.9
+   }
+  },
+  "resolution": 0.1,
+  "n_M>=2.0": 7401,
+  "n_M>=2.5": 2704,
+  "n_M>=3.0": 1068,
+  "maxc_mode_bin": 1.4
+ },
+ "domain_class": {
+  "foreign_or_unlabelled": {
+   "n": 549,
+   "n_M>=2.5": 158,
+   "maxc_mode_bin": 2.0
+  },
+  "open_sea": {
+   "n": 3645,
+   "n_M>=2.5": 496,
+   "maxc_mode_bin": 1.5
+  },
+  "turkey_inland_water": {
+   "n": 953,
+   "n_M>=2.5": 68,
+   "maxc_mode_bin": 1.4
+  },
+  "turkey_land": {
+   "n": 27041,
+   "n_M>=2.5": 1980,
+   "maxc_mode_bin": 1.4
+  },
+  "unlabelled": {
+   "n": 3,
+   "n_M>=2.5": 2,
+   "maxc_mode_bin": 2.1
+  }
+ },
+ "depth": {
+  "range_km": [
+   -0.034,
+   97.44
+  ],
+  "share_depth_exactly_7.00": 0.344,
+  "share_depth_6.9_to_7.1": 0.567,
+  "share_depth_lt_30": 0.992
+ }
+}

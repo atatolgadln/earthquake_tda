@@ -1,0 +1,27 @@
+{
+ "rows": 33886,
+ "time_first": "2009-01-01 00:50:11",
+ "time_last": "2010-12-31 23:15:39",
+ "unparseable_dates": 0,
+ "lat_range": [
+  35.003,
+  42.982
+ ],
+ "lon_range": [
+  25.026,
+  44.996
+ ],
+ "depth_min": 1.01,
+ "n_depth_lt_1km": 0,
+ "mag_min": 1.0,
+ "duplicate_ids": 0,
+ "missing_values": 0,
+ "types": {
+  "MD": 32788,
+  "ML": 1097,
+  "MW": 1
+ },
+ "warnings": [
+  "no events shallower than 1 km: a minimum-depth filter may have been applied"
+ ]
+}

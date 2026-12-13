@@ -1,0 +1,34 @@
+{
+ "rips|all": {
+  "n_major": 8,
+  "n_ordinary": 14,
+  "median_major_km": 51.96,
+  "median_ordinary_km": 46.16,
+  "ratio": 1.13,
+  "mannwhitney_p_one_sided_indicative": 0.1333
+ },
+ "rips|without_2019-H2": {
+  "n_major": 7,
+  "n_ordinary": 14,
+  "median_major_km": 52.35,
+  "median_ordinary_km": 46.16,
+  "ratio": 1.13,
+  "mannwhitney_p_one_sided_indicative": 0.0642
+ },
+ "dtm|all": {
+  "n_major": 8,
+  "n_ordinary": 14,
+  "median_major_km": 45.73,
+  "median_ordinary_km": 40.68,
+  "ratio": 1.12,
+  "mannwhitney_p_one_sided_indicative": 0.5398
+ },
+ "dtm|without_2019-H2": {
+  "n_major": 7,
+  "n_ordinary": 14,
+  "median_major_km": 46.01,
+  "median_ordinary_km": 40.68,
+  "ratio": 1.13,
+  "mannwhitney_p_one_sided_indicative": 0.4279
+ }
+}

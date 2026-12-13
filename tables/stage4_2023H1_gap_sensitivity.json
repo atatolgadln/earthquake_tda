@@ -1,0 +1,15 @@
+{
+ "gap": [
+  "2023-02-06 04:17:32",
+  "2023-02-13 00:00:00"
+ ],
+ "with_gap_removed": {
+  "n_all": 45510,
+  "Mc_MAXC+0.2": 1.8,
+  "Mc_GFT95": 1.9,
+  "raw_M2.5": 6237,
+  "decl_M2.5": 376
+ },
+ "events_in_gap_M2.5": 2765,
+ "events_in_gap_M2.5_kept_by_declustering": 75
+}

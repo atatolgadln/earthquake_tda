@@ -1,0 +1,15 @@
+{
+ "traces_in_domain": 343,
+ "catalogues": {
+  "EMME": 343
+ },
+ "traces_with_Turkey_ids_ME_TR": 322,
+ "length_in_domain_km": 19868.0,
+ "events": 7782,
+ "events_share_within_10km": 0.587,
+ "uniform_share_within_10km": 0.413,
+ "events_median_distance_km": 7.9,
+ "uniform_median_distance_km": 13.0,
+ "events_farther_than_50km": 194,
+ "events_share_farther_than_50km": 0.025
+}

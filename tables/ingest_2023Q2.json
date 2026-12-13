@@ -1,0 +1,24 @@
+{
+ "rows": 20500,
+ "time_first": "2023-04-01 00:01:13",
+ "time_last": "2023-06-30 23:47:08",
+ "unparseable_dates": 0,
+ "lat_range": [
+  35.01,
+  42.827
+ ],
+ "lon_range": [
+  25.031,
+  44.98
+ ],
+ "depth_min": 0.0,
+ "n_depth_lt_1km": 10,
+ "mag_min": 1.0,
+ "duplicate_ids": 0,
+ "missing_values": 0,
+ "types": {
+  "ML": 20339,
+  "MW": 161
+ },
+ "warnings": []
+}

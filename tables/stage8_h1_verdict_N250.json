@@ -1,0 +1,34 @@
+{
+ "raw|rips": {
+  "n_recurrent_features": 0,
+  "labels": {},
+  "H1_positive_windows": [],
+  "n_positive": 0,
+  "H1_supported": false
+ },
+ "raw|dtm": {
+  "n_recurrent_features": 0,
+  "labels": {},
+  "H1_positive_windows": [],
+  "n_positive": 0,
+  "H1_supported": false
+ },
+ "declustered|rips": {
+  "n_recurrent_features": 2,
+  "labels": {
+   "noise": 2
+  },
+  "H1_positive_windows": [],
+  "n_positive": 0,
+  "H1_supported": false
+ },
+ "declustered|dtm": {
+  "n_recurrent_features": 1,
+  "labels": {
+   "noise": 1
+  },
+  "H1_positive_windows": [],
+  "n_positive": 0,
+  "H1_supported": false
+ }
+}

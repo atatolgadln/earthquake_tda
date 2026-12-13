@@ -1,0 +1,25 @@
+{
+ "rows": 98655,
+ "time_first": "2019-01-01 01:22:05",
+ "time_last": "2022-12-31 23:39:24",
+ "unparseable_dates": 0,
+ "lat_range": [
+  35.001,
+  43.0
+ ],
+ "lon_range": [
+  25.0,
+  44.993
+ ],
+ "depth_min": 0.0,
+ "n_depth_lt_1km": 25,
+ "mag_min": 1.0,
+ "duplicate_ids": 0,
+ "missing_values": 0,
+ "types": {
+  "ML": 96661,
+  "MW": 1989,
+  "MD": 5
+ },
+ "warnings": []
+}

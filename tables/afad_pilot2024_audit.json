@@ -1,0 +1,95 @@
+{
+ "file": "data_raw/afad_pilot_raw.csv",
+ "sha256": "98ad7c568bdbcf12f13ebffa5a9698416a7aca360bb574ce1ea113c5d2789b84",
+ "n_rows": 18618,
+ "columns": [
+  "Date",
+  "Longitude",
+  "Latitude",
+  "Depth",
+  "Rms",
+  "Type",
+  "Magnitude",
+  "Location",
+  "EventID"
+ ],
+ "checks": {
+  "unparseable_dates": 0,
+  "missing_values": {},
+  "duplicate_event_ids": 0,
+  "duplicate_time_location_magnitude": 0
+ },
+ "coverage": {
+  "time_first": "2024-01-01 16:06:32",
+  "time_last": "2024-12-31 13:46:28",
+  "requested_period": [
+   "2024-01-01 00:00:00",
+   "2024-12-31 23:59:59"
+  ],
+  "lat_range": [
+   35.90245,
+   41.92012
+  ],
+  "lon_range": [
+   35.02589,
+   42.99877
+  ],
+  "requested_box": {
+   "lat": [
+    35.0,
+    43.0
+   ],
+   "lon": [
+    25.0,
+    45.0
+   ]
+  },
+  "n_provinces": 43,
+  "events_per_month": {
+   "2024-01-01": 2154,
+   "2024-02-01": 1846,
+   "2024-03-01": 1731,
+   "2024-04-01": 1767,
+   "2024-05-01": 1605,
+   "2024-06-01": 1363,
+   "2024-07-01": 1194,
+   "2024-08-01": 1446,
+   "2024-09-01": 1059,
+   "2024-10-01": 1534,
+   "2024-11-01": 1522,
+   "2024-12-01": 1397
+  }
+ },
+ "magnitude": {
+  "types": {
+   "ML": 18501,
+   "MW": 117
+  },
+  "by_type": {
+   "ML": {
+    "min": 0.5,
+    "median": 1.5,
+    "max": 4.9
+   },
+   "MW": {
+    "min": 3.0,
+    "median": 4.0,
+    "max": 5.9
+   }
+  },
+  "resolution": 0.1,
+  "n_M>=2.0": 4219,
+  "n_M>=2.5": 1564,
+  "n_M>=3.0": 590,
+  "maxc_mode_bin": 1.4
+ },
+ "depth": {
+  "range_km": [
+   0.0,
+   41.22
+  ],
+  "share_depth_exactly_7.00": 0.373,
+  "share_depth_6.9_to_7.1": 0.608,
+  "share_depth_lt_30": 0.999
+ }
+}

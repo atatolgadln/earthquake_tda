@@ -1,0 +1,12 @@
+yil,secildi,kalicilik_km,asilan_yumusatilmis,merkez_lon,merkez_lat,yaricap_km,daire_alanda,L_km,p_ulusal,sinif,aday_ucgen,aday_p_min,aday_p_max,boylam_bandi,p_bolgesel,sinif_bolgesel_ek_bilgi
+2015,False,70.6,15,29.06,38.54,70.8,True,386.8,0.562,belirgin olmayan boşluk,7,0.29,0.563,batı,0.367,belirgin olmayan boşluk
+2016,False,71.0,24,31.87,39.37,87.0,True,753.2,0.84,belirgin olmayan boşluk,6,0.83,0.845,batı,0.73,belirgin olmayan boşluk
+2017,True,153.3,39,33.77,38.09,146.2,True,1131.9,0.086,belirgin olmayan boşluk,16,0.074,0.098,orta,0.157,belirgin olmayan boşluk
+2018,False,102.6,37,36.6,39.26,105.1,True,917.1,0.62,belirgin olmayan boşluk,7,0.62,0.682,orta,0.776,belirgin olmayan boşluk
+2019,False,94.9,28,35.64,39.96,113.0,True,1095.6,0.675,belirgin olmayan boşluk,8,0.499,0.795,orta,0.853,belirgin olmayan boşluk
+2020,False,97.8,28,34.6,39.2,110.8,True,907.3,0.48,belirgin olmayan boşluk,4,0.48,0.49,orta,0.669,belirgin olmayan boşluk
+2021,True,144.3,39,31.99,39.75,132.4,True,1650.8,0.864,belirgin olmayan boşluk,9,0.676,0.906,batı,0.798,belirgin olmayan boşluk
+2022,False,103.8,23,34.0,38.3,110.2,True,592.9,0.116,belirgin olmayan boşluk,2,0.052,0.116,orta,0.249,belirgin olmayan boşluk
+2023,False,104.3,37,35.05,39.51,99.9,True,887.3,0.697,belirgin olmayan boşluk,5,0.697,0.747,orta,0.831,belirgin olmayan boşluk
+2024,False,96.1,31,33.63,38.67,104.1,True,708.1,0.374,belirgin olmayan boşluk,4,0.374,0.431,orta,0.551,belirgin olmayan boşluk
+2025,False,111.0,35,30.99,39.52,105.5,True,772.2,0.455,belirgin olmayan boşluk,5,0.455,0.816,batı,0.103,belirgin olmayan boşluk

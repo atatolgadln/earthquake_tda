@@ -1,0 +1,68 @@
+{
+ "2023-H1": {
+  "whole_domain": {
+   "n": 20057,
+   "MAXC": 1.5,
+   "MAXC+0.2": 1.7,
+   "GFT90": 1.4,
+   "GFT95": 1.7,
+   "MAXC_boot_mean": 1.51,
+   "MAXC_boot_sd": 0.08,
+   "GFT90_boot_mean": 1.44,
+   "GFT90_boot_sd": 0.05,
+   "b_at_MAXC+0.2": 0.86,
+   "n_above_MAXC+0.2": 9977
+  },
+  "central (32–38°E)": {
+   "n": 12036,
+   "MAXC": 1.7,
+   "MAXC+0.2": 1.9,
+   "GFT90": 1.5,
+   "GFT95": 1.8,
+   "b_at_MAXC+0.2": 0.9,
+   "n_above_MAXC+0.2": 4851
+  },
+  "east (≥38°E)": {
+   "n": 5597,
+   "MAXC": 1.2,
+   "MAXC+0.2": 1.4,
+   "GFT90": 1.2,
+   "GFT95": 1.5,
+   "b_at_MAXC+0.2": 0.8,
+   "n_above_MAXC+0.2": 3531
+  },
+  "sea (≤50 km)": {
+   "n": 705,
+   "MAXC": 1.5,
+   "MAXC+0.2": 1.7,
+   "GFT90": 1.5,
+   "GFT95": 1.8,
+   "b_at_MAXC+0.2": 0.8,
+   "n_above_MAXC+0.2": 393
+  },
+  "west (<32°E)": {
+   "n": 1719,
+   "MAXC": 1.2,
+   "MAXC+0.2": 1.4,
+   "GFT90": 1.1,
+   "GFT95": 1.4,
+   "b_at_MAXC+0.2": 0.92,
+   "n_above_MAXC+0.2": 1011
+  }
+ },
+ "whole_year": {
+  "whole_domain": {
+   "n": 20057,
+   "MAXC": 1.5,
+   "MAXC+0.2": 1.7,
+   "GFT90": 1.4,
+   "GFT95": 1.7,
+   "MAXC_boot_mean": 1.51,
+   "MAXC_boot_sd": 0.08,
+   "GFT90_boot_mean": 1.44,
+   "GFT90_boot_sd": 0.05,
+   "b_at_MAXC+0.2": 0.86,
+   "n_above_MAXC+0.2": 9977
+  }
+ }
+}

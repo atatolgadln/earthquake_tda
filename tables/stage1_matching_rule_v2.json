@@ -1,0 +1,70 @@
+{
+ "clean_rips": {
+  "ref_persistence": 22.36,
+  "ref_death": 29.34,
+  "ref_centroid_error_vs_true_hole_km": 1.44,
+  "rho=0.1": {
+   "delta_km": 2.9,
+   "recurrence": 0.7
+  },
+  "rho=0.25": {
+   "delta_km": 7.3,
+   "recurrence": 0.8
+  },
+  "rho=0.5": {
+   "delta_km": 14.7,
+   "recurrence": 0.8
+  }
+ },
+ "clean_dtm": {
+  "ref_persistence": 21.03,
+  "ref_death": 35.04,
+  "ref_centroid_error_vs_true_hole_km": 1.41,
+  "rho=0.1": {
+   "delta_km": 3.5,
+   "recurrence": 1.0
+  },
+  "rho=0.25": {
+   "delta_km": 8.8,
+   "recurrence": 1.0
+  },
+  "rho=0.5": {
+   "delta_km": 17.5,
+   "recurrence": 1.0
+  }
+ },
+ "outliers_in_hole_rips": {
+  "ref_persistence": 13.19,
+  "ref_death": 19.71,
+  "ref_centroid_error_vs_true_hole_km": 5.79,
+  "rho=0.1": {
+   "delta_km": 2.0,
+   "recurrence": 0.1
+  },
+  "rho=0.25": {
+   "delta_km": 4.9,
+   "recurrence": 0.4
+  },
+  "rho=0.5": {
+   "delta_km": 9.9,
+   "recurrence": 0.55
+  }
+ },
+ "outliers_in_hole_dtm": {
+  "ref_persistence": 17.37,
+  "ref_death": 30.79,
+  "ref_centroid_error_vs_true_hole_km": 4.18,
+  "rho=0.1": {
+   "delta_km": 3.1,
+   "recurrence": 0.3
+  },
+  "rho=0.25": {
+   "delta_km": 7.7,
+   "recurrence": 0.7
+  },
+  "rho=0.5": {
+   "delta_km": 15.4,
+   "recurrence": 0.75
+  }
+ }
+}

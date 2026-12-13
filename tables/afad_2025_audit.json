@@ -1,0 +1,125 @@
+{
+ "file": "data_raw/afad_2025_raw.csv",
+ "sha256": "8ec3d07a0eff0819eced0eaa6141796252114eb2b38107da0b68978b9d7a7b24",
+ "n_rows": 50247,
+ "columns": [
+  "Date",
+  "Longitude",
+  "Latitude",
+  "Depth",
+  "Rms",
+  "Type",
+  "Magnitude",
+  "Location",
+  "EventID"
+ ],
+ "checks": {
+  "unparseable_dates": 0,
+  "missing_values": {
+   "Location": 13,
+   "province": 1904
+  },
+  "duplicate_event_ids": 0,
+  "duplicate_time_location_magnitude": 0
+ },
+ "coverage": {
+  "time_first": "2025-01-01 00:57:49",
+  "time_last": "2025-12-31 23:58:05",
+  "requested_period": [
+   "2025-01-01 00:00:00",
+   "2025-12-31 23:59:59"
+  ],
+  "lat_range": [
+   35.00056,
+   42.99861
+  ],
+  "lon_range": [
+   25.01364,
+   44.98043
+  ],
+  "requested_box": {
+   "lat": [
+    35.0,
+    43.0
+   ],
+   "lon": [
+    25.0,
+    45.0
+   ]
+  },
+  "n_provinces": 83,
+  "events_per_month": {
+   "2025-01-01": 2808,
+   "2025-02-01": 3387,
+   "2025-03-01": 2170,
+   "2025-04-01": 3157,
+   "2025-05-01": 2941,
+   "2025-06-01": 2650,
+   "2025-07-01": 2263,
+   "2025-08-01": 8728,
+   "2025-09-01": 5444,
+   "2025-10-01": 5622,
+   "2025-11-01": 7032,
+   "2025-12-01": 4045
+  }
+ },
+ "magnitude": {
+  "types": {
+   "ML": 49741,
+   "MW": 506
+  },
+  "by_type": {
+   "ML": {
+    "min": 1.0,
+    "median": 1.5,
+    "max": 4.9
+   },
+   "MW": {
+    "min": 2.7,
+    "median": 4.1,
+    "max": 6.2
+   }
+  },
+  "resolution": 0.1,
+  "n_M>=2.0": 12653,
+  "n_M>=2.5": 5565,
+  "n_M>=3.0": 2418,
+  "maxc_mode_bin": 1.2
+ },
+ "domain_class": {
+  "foreign_or_unlabelled": {
+   "n": 541,
+   "n_M>=2.5": 111,
+   "maxc_mode_bin": 2.0
+  },
+  "open_sea": {
+   "n": 4948,
+   "n_M>=2.5": 1839,
+   "maxc_mode_bin": 1.8
+  },
+  "turkey_inland_water": {
+   "n": 1668,
+   "n_M>=2.5": 256,
+   "maxc_mode_bin": 1.5
+  },
+  "turkey_land": {
+   "n": 43076,
+   "n_M>=2.5": 3359,
+   "maxc_mode_bin": 1.2
+  },
+  "unlabelled": {
+   "n": 14,
+   "n_M>=2.5": 0,
+   "maxc_mode_bin": 1.4
+  }
+ },
+ "depth": {
+  "range_km": [
+   0.0,
+   99.34
+  ],
+  "share_depth_exactly_7.00": 0.339,
+  "share_depth_6.9_to_7.1": 0.509,
+  "share_depth_lt_30": 0.995
+ }
+}

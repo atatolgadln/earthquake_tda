@@ -1,0 +1,158 @@
+{
+ "settings": {
+  "caps": {
+   "rips": 30.0,
+   "dtm": 45.0
+  },
+  "K_FULL": 10,
+  "K_SUB": 4,
+  "N_SUB": 300,
+  "N_REP": 20,
+  "deltas_km": [
+   3.0,
+   5.0,
+   10.0
+  ],
+  "rel_tol": 0.25
+ },
+ "clean": {
+  "n_points": 780,
+  "full_rips": {
+   "hole_found_within_5km": true,
+   "hole_birth": 3.481,
+   "hole_death": 26.743,
+   "hole_persistence": 23.262,
+   "hole_centroid_error_km": 0.82,
+   "next_largest_persistence": 5.824,
+   "is_most_persistent": true,
+   "seconds": 16.0
+  },
+  "full_dtm": {
+   "hole_found_within_5km": true,
+   "hole_birth": 11.183,
+   "hole_death": 34.146,
+   "hole_persistence": 22.963,
+   "hole_centroid_error_km": 0.82,
+   "next_largest_persistence": 1.125,
+   "is_most_persistent": true,
+   "seconds": 45.4
+  },
+  "subsample_median_nn_km": 1.05,
+  "subsample_rips": {
+   "delta=3km": {
+    "located_fraction": 0.7,
+    "located_and_persistence_within_25pct_of_median": 0.7,
+    "median_persistence": 22.45,
+    "median_centroid_error_km": 2.35,
+    "recurrent_by_80pct_rule": false
+   },
+   "delta=5km": {
+    "located_fraction": 0.8,
+    "located_and_persistence_within_25pct_of_median": 0.8,
+    "median_persistence": 22.45,
+    "median_centroid_error_km": 2.37,
+    "recurrent_by_80pct_rule": true
+   },
+   "delta=10km": {
+    "located_fraction": 0.8,
+    "located_and_persistence_within_25pct_of_median": 0.8,
+    "median_persistence": 22.45,
+    "median_centroid_error_km": 2.37,
+    "recurrent_by_80pct_rule": true
+   }
+  },
+  "subsample_dtm": {
+   "delta=3km": {
+    "located_fraction": 0.9,
+    "located_and_persistence_within_25pct_of_median": 0.9,
+    "median_persistence": 21.151,
+    "median_centroid_error_km": 2.13,
+    "recurrent_by_80pct_rule": true
+   },
+   "delta=5km": {
+    "located_fraction": 1.0,
+    "located_and_persistence_within_25pct_of_median": 1.0,
+    "median_persistence": 21.025,
+    "median_centroid_error_km": 2.16,
+    "recurrent_by_80pct_rule": true
+   },
+   "delta=10km": {
+    "located_fraction": 1.0,
+    "located_and_persistence_within_25pct_of_median": 1.0,
+    "median_persistence": 21.025,
+    "median_centroid_error_km": 2.16,
+    "recurrent_by_80pct_rule": true
+   }
+  }
+ },
+ "outliers_in_hole": {
+  "n_points": 786,
+  "full_rips": {
+   "hole_found_within_5km": false,
+   "hole_birth": null,
+   "hole_death": null,
+   "hole_persistence": null,
+   "hole_centroid_error_km": null,
+   "next_largest_persistence": 12.317,
+   "is_most_persistent": false,
+   "seconds": 15.5
+  },
+  "full_dtm": {
+   "hole_found_within_5km": true,
+   "hole_birth": 25.632,
+   "hole_death": 25.901,
+   "hole_persistence": 0.269,
+   "hole_centroid_error_km": 4.13,
+   "next_largest_persistence": 17.126,
+   "is_most_persistent": false,
+   "seconds": 46.5
+  },
+  "subsample_median_nn_km": 1.05,
+  "subsample_rips": {
+   "delta=3km": {
+    "located_fraction": 0.05,
+    "located_and_persistence_within_25pct_of_median": 0.05,
+    "median_persistence": 21.984,
+    "median_centroid_error_km": 2.92,
+    "recurrent_by_80pct_rule": false
+   },
+   "delta=5km": {
+    "located_fraction": 0.25,
+    "located_and_persistence_within_25pct_of_median": 0.15,
+    "median_persistence": 11.898,
+    "median_centroid_error_km": 4.27,
+    "recurrent_by_80pct_rule": false
+   },
+   "delta=10km": {
+    "located_fraction": 0.95,
+    "located_and_persistence_within_25pct_of_median": 0.65,
+    "median_persistence": 13.022,
+    "median_centroid_error_km": 7.46,
+    "recurrent_by_80pct_rule": false
+   }
+  },
+  "subsample_dtm": {
+   "delta=3km": {
+    "located_fraction": 0.1,
+    "located_and_persistence_within_25pct_of_median": 0.1,
+    "median_persistence": 21.778,
+    "median_centroid_error_km": 1.63,
+    "recurrent_by_80pct_rule": false
+   },
+   "delta=5km": {
+    "located_fraction": 0.35,
+    "located_and_persistence_within_25pct_of_median": 0.35,
+    "median_persistence": 18.485,
+    "median_centroid_error_km": 3.85,
+    "recurrent_by_80pct_rule": false
+   },
+   "delta=10km": {
+    "located_fraction": 0.95,
+    "located_and_persistence_within_25pct_of_median": 0.7,
+    "median_persistence": 17.471,
+    "median_centroid_error_km": 5.59,
+    "recurrent_by_80pct_rule": false
+   }
+  }
+ }
+}
