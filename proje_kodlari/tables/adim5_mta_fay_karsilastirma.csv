@@ -1,0 +1,13 @@
+yil,sira,kaynak,referans,kalicilik_km,merkez_lon,merkez_lat,yaricap_km,daire_referansin_icinde,aday_ucgen,karsilastirma,L_km,rastgele_ortanca,faysiz_rastgele_oran,p,aday_p_min,aday_p_max,sinif,p_0.5r,sinif_0.5r,karsilastirma_0.5r,p_1.5r,sinif_1.5r,karsilastirma_1.5r
+2017,1,gem,D,153.34,33.77,38.09,146.2,True,16,uzunluk,1131.9,1620.6,0.0,0.086,0.074,0.098,belirgin olmayan boşluk,0.078,belirgin olmayan boşluk,uzunluk,0.061,belirgin olmayan boşluk,uzunluk
+2017,1,gem,TR,153.34,33.77,38.09,146.2,True,16,uzunluk,1131.9,1631.6,0.0,0.043,0.033,0.049,sakin blok adayı,0.042,sakin blok adayı,uzunluk,0.331,belirgin olmayan boşluk,yoğunluk
+2017,1,mta,D,153.34,33.77,38.09,146.2,True,16,uzunluk,1545.6,2212.8,0.0,0.191,0.191,0.361,belirgin olmayan boşluk,0.338,belirgin olmayan boşluk,uzunluk,0.036,sakin blok adayı,uzunluk
+2017,1,mta,TR,153.34,33.77,38.09,146.2,True,16,uzunluk,1545.6,2253.0,0.0,0.187,0.187,0.334,belirgin olmayan boşluk,0.297,belirgin olmayan boşluk,uzunluk,0.089,belirgin olmayan boşluk,yoğunluk
+2017,1,mta123,D,153.34,33.77,38.09,146.2,True,16,uzunluk,1374.6,2007.8,0.0,0.203,0.203,0.376,belirgin olmayan boşluk,0.389,belirgin olmayan boşluk,uzunluk,0.046,sakin blok adayı,uzunluk
+2017,1,mta123,TR,153.34,33.77,38.09,146.2,True,16,uzunluk,1374.6,2058.6,0.0,0.184,0.184,0.335,belirgin olmayan boşluk,0.343,belirgin olmayan boşluk,uzunluk,0.149,belirgin olmayan boşluk,yoğunluk
+2021,2,gem,D,144.26,31.99,39.75,132.4,True,9,uzunluk,1650.8,1369.6,0.0,0.864,0.676,0.906,belirgin olmayan boşluk,0.9,belirgin olmayan boşluk,uzunluk,0.718,belirgin olmayan boşluk,uzunluk
+2021,2,gem,TR,144.26,31.99,39.75,132.4,True,9,uzunluk,1650.8,1371.3,0.0,0.858,0.674,0.89,belirgin olmayan boşluk,0.868,belirgin olmayan boşluk,uzunluk,0.752,belirgin olmayan boşluk,yoğunluk
+2021,2,mta,D,144.26,31.99,39.75,132.4,True,9,uzunluk,1383.0,1945.5,0.0,0.244,0.09,0.536,belirgin olmayan boşluk,0.084,belirgin olmayan boşluk,uzunluk,0.474,belirgin olmayan boşluk,uzunluk
+2021,2,mta,TR,144.26,31.99,39.75,132.4,True,9,uzunluk,1383.0,1909.7,0.0,0.242,0.084,0.543,belirgin olmayan boşluk,0.036,sakin blok adayı,uzunluk,0.434,belirgin olmayan boşluk,yoğunluk
+2021,2,mta123,D,144.26,31.99,39.75,132.4,True,9,uzunluk,1171.7,1796.0,0.0,0.204,0.077,0.522,belirgin olmayan boşluk,0.075,belirgin olmayan boşluk,uzunluk,0.461,belirgin olmayan boşluk,uzunluk
+2021,2,mta123,TR,144.26,31.99,39.75,132.4,True,9,uzunluk,1171.7,1767.3,0.0,0.182,0.073,0.533,belirgin olmayan boşluk,0.013,sakin blok adayı,uzunluk,0.401,belirgin olmayan boşluk,yoğunluk
